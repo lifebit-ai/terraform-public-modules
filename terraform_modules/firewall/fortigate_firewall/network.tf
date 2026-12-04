@@ -33,7 +33,7 @@ resource "aws_route" "internalroute" {
 
 module "sg_alb_public" {
   source  = "terraform-aws-modules/security-group/aws"
-  version = "5.1.0"
+  version = "6.0.0"
 
   name        = format("%s%s", "sg_alb", "public")
   description = format("%s%s", "Security group for ALB", "public")
@@ -71,7 +71,7 @@ module "sg_alb_public" {
 
 module "sg_alb_allow_all" {
   source  = "terraform-aws-modules/security-group/aws"
-  version = "5.1.0"
+  version = "6.0.0"
 
   name        = format("%s%s", "sg_alb", "AllowAll")
   description = format("%s%s", "Security group for ALB", " internal and ha sync")
