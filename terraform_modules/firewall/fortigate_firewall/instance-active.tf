@@ -76,7 +76,7 @@ data "template_file" "fgtactive" {
 
 module "fgtactive" {
   source  = "terraform-aws-modules/ec2-instance/aws"
-  version = "5.2.1"
+  version = "6.4.1"
 
   create               = var.run_ngfw
   ami                  = var.ami

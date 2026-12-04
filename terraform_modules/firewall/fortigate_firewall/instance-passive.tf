@@ -77,7 +77,7 @@ data "template_file" "fgtpassive" {
 
 module "fgtpassive" {
   source  = "terraform-aws-modules/ec2-instance/aws"
-  version = "5.2.1"
+  version = "6.4.1"
 
   create               = var.run_ngfw && var.run_passive_ngfw ? true : false
   depends_on           = [module.fgtactive]
